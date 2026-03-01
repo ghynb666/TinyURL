@@ -10,7 +10,7 @@ import java.net.URL;
 public class UrlValidator {
     
     /** URL格式正则表达式 */
-    private static final String URL_REGEX = "^(https?|ftp)://[-a-zA-Z0-9+&@#/%?=~_|!:,.;]*[-a-zA-Z0-9+&@#/%=~_|]";
+    private static final String URL_REGEX = "^(https?|ftp)://.+";
 
     /**
      * 验证URL是否合法
