@@ -23,7 +23,7 @@ public class UrlMapping {
     private String originalUrl;
 
     /** 短链接编码，由Base62算法生成，唯一索引 */
-    @Column(name = "short_code", nullable = false, unique = true, length = 10)
+    @Column(name = "short_code", unique = true, length = 10)
     private String shortCode;
 
     /** 创建时间 */

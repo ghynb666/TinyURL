@@ -46,6 +46,7 @@ public class UrlService {
         // 先保存获取自增ID
         UrlMapping mapping = new UrlMapping();
         mapping.setOriginalUrl(originalUrl);
+        mapping.setShortCode("");
         mapping = urlMappingRepository.save(mapping);
         // 将ID编码为短码
         String shortCode = Base62Encoder.encode(mapping.getId());
